@@ -138,7 +138,8 @@ footer a{color:var(--soft)}
  .stamp{margin:0 auto}
  .free img{max-width:180px;margin:0 auto}
  .top .help{display:none}
- .sticky{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 14px;background:rgba(246,240,228,.96);border-top:2px solid var(--line);z-index:9}
+ .sticky.on{display:block}
+ .sticky{position:fixed;left:0;right:0;bottom:0;padding:10px 14px;background:rgba(246,240,228,.96);border-top:2px solid var(--line);z-index:9}
  .sticky .btn{width:100%}
 }
 </style>
@@ -147,7 +148,7 @@ footer a{color:var(--soft)}
 
 <header class="top"><div class="wrap">
  <a class="brand" href="#"><img src="img/mark.svg" alt="">Slow Down, <b>GUS</b></a>
- <span class="help">Questions? <a href="mailto:danigball@gmail.com">danigball@gmail.com</a></span>
+ <span class="help">30-day money-back guarantee</span>
 </div></header>
 
 <section class="hero"><div class="wrap">
@@ -161,7 +162,6 @@ footer a{color:var(--soft)}
    <li>No apps · no subscription · 30-day money-back guarantee</li>
    <li>Secure checkout by Stripe: card, Apple Pay or Google Pay</li>
   </ul>
-  <p style="margin:18px 0 0;font-size:19px">Not ready today? <a href="free/" style="color:var(--green);font-weight:700">Get the free Fridge Card &rarr;</a></p>
  </div>
  <figure class="polaroid"><img src="img/gusC.jpg" alt="Gus on his front porch"><p>Gus, from the YouTube channel <i>Slow Down, Gus</i></p></figure>
 </div></section>
@@ -270,7 +270,7 @@ footer a{color:var(--soft)}
 
 <section style="padding-top:0"><div class="narrow">
  <h2>Questions people ask</h2>
- <details><summary>Do I have to be good with computers?</summary><p>Not at all. Right after you pay, a big download button appears, and we also email you a link. Open it on any device, or print it once and you're done.</p></details>
+ <details><summary>Do I have to be good with computers?</summary><p>Not at all. Right after you pay, a big download button appears. Tap it, save the PDF, or print it once and you're done. Lost it? Write to danigball@gmail.com with the email you paid with and we'll send you a fresh copy the same day.</p></details>
  <details><summary>Do I have to print it?</summary><p>No. It reads comfortably on a screen. We do recommend printing at least the one-page fridge sheet and keeping it by the phone.</p></details>
  <details><summary>Will anything come in the mail?</summary><p>No. It's a digital download you can print at home. Nothing is shipped.</p></details>
  <details><summary>Is it safe to pay here?</summary><p>Yes. Checkout is encrypted and handled by the payment provider. We never see your card number, and you don't need to create an account.</p></details>
@@ -296,16 +296,17 @@ footer a{color:var(--soft)}
 
 <footer><div class="narrow">
  <p><a class="brand" href="#" style="font-size:18px"><img src="img/mark.svg" alt="" style="height:26px">Slow Down, <b style="font-size:18px">GUS</b></a></p>
- <p>© 2026 Slow Down, Gus · Support: <a href="mailto:danigball@gmail.com">danigball@gmail.com</a> · Torrejón de Ardoz (Madrid), Spain</p>
+ <p>© 2026 Slow Down, Gus · Support: <a href="mailto:danigball@gmail.com">danigball@gmail.com</a> · <a href="legal.html">Legal &amp; refunds</a></p>
  <p>Important: Gus is a fictional educational character presented with AI-generated video and voice. The scripts, checklists and examples in The Call-Back Kit are for general education only and are not legal, financial or security consulting advice. Slow Down, Gus is not affiliated with, endorsed by or sponsored by the FTC, FBI, FCC, AARP, or any government agency or bank. No guide can prevent every fraud attempt.</p>
  <p><a href="legal.html#privacy">Privacy Policy</a> · <a href="legal.html#terms">Terms</a> · <a href="legal.html#refunds">Refund Policy</a></p>
 </div></footer>
 
-<div class="sticky"><a class="btn" href="#kit" data-buy="kit">Get the Kit — $27</a></div>
+<div class="sticky" id="stk"><a class="btn" href="#kit" data-buy="kit">Get the Kit — $27 · 30-Day Guarantee</a></div>
 <script>
 /* Enlaces de pago de Stripe (Payment Links). Se rellenan cuando exista la cuenta «Slow Down Gus». */
 const BUY = { kit: "https://buy.stripe.com/4gMaEQ7Vl3S86pS32Vebu00", kitpack: "https://buy.stripe.com/4gMcMY4J99csbKcfPHebu01" };
 document.querySelectorAll("[data-buy]").forEach(a => { const u = BUY[a.dataset.buy]; if (u) a.href = u; else a.addEventListener("click", e => { e.preventDefault(); alert("Checkout opens very soon. Thank you for your patience!"); }); });
 </script>
+<script>(function(){var b=document.querySelector('.btn[data-buy="kit"]'),t=document.getElementById("stk");if(!b||!t)return;function f(){t.classList.toggle("on",b.getBoundingClientRect().bottom<0)}addEventListener("scroll",f,{passive:true});f()})();</script>
 </body>
 </html>
