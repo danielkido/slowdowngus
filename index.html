@@ -143,7 +143,7 @@ footer a{color:var(--soft)}
  .sticky .btn{width:100%}
 }
 </style>
-</head>
+<script type="text/javascript">(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","zvi319ahik");</script></head>
 <body>
 
 <header class="top"><div class="wrap">
@@ -224,11 +224,11 @@ footer a{color:var(--soft)}
   </ul>
  </div>
  <aside class="bump">
-  <span class="tag">ADD IT FOR +$9</span>
+  <span class="tag">ADD IT FOR +$15</span>
   <h3>The Family Safe-Word Pack</h3>
   <p style="margin:0">A ready-to-send letter for your grandkids, a 10-minute family meeting, a quick practice drill and 6 cut-out safe-word cards, one for each person in the family.</p>
   <img src="img/bump_cards.png" alt="Family safe-word wallet cards">
-  <p style="margin:16px 0 0"><a class="btn" style="width:100%;box-sizing:border-box;font-size:18px" href="#kit" data-buy="kitpack">Kit + Family Pack — $36<small>One payment · both downloads</small></a></p>
+  <p style="margin:16px 0 0"><a class="btn" style="width:100%;box-sizing:border-box;font-size:18px" href="#kit" data-buy="kitpack">Kit + Family Pack — $42<small>One payment · both downloads</small></a></p>
  </aside>
 </div></section>
 
@@ -271,7 +271,7 @@ footer a{color:var(--soft)}
 
 <section style="padding-top:0"><div class="narrow">
  <h2>Questions people ask</h2>
- <details><summary>Do I have to be good with computers?</summary><p>Not at all. Right after you pay, a big download button appears. Tap it, save the PDF, or print it once and you're done. Lost it? Write to danigball@gmail.com with the email you paid with and we'll send you a fresh copy the same day.</p></details>
+ <details><summary>Do I have to be good with computers?</summary><p>Not at all. Right after you pay, a big download button appears, and we email you a copy too. Tap it, save the PDF, or print it once and you're done. Lost it? Write to danigball@gmail.com with the email you paid with and we'll send you a fresh copy the same day.</p></details>
  <details><summary>Do I have to print it?</summary><p>No. It reads comfortably on a screen. We do recommend printing at least the one-page fridge sheet and keeping it by the phone.</p></details>
  <details><summary>Will anything come in the mail?</summary><p>No. It's a digital download you can print at home. Nothing is shipped.</p></details>
  <details><summary>Is it safe to pay here?</summary><p>Yes. Checkout is encrypted and handled by the payment provider. We never see your card number, and you don't need to create an account.</p></details>
@@ -305,7 +305,7 @@ footer a{color:var(--soft)}
 <div class="sticky" id="stk"><a class="btn" href="#kit" data-buy="kit">Get the Kit — $27 · 30-Day Guarantee</a></div>
 <script>
 /* Enlaces de pago de Stripe (Payment Links). Se rellenan cuando exista la cuenta «Slow Down Gus». */
-const BUY = { kit: "https://buy.stripe.com/4gMaEQ7Vl3S86pS32Vebu00", kitpack: "https://buy.stripe.com/4gMcMY4J99csbKcfPHebu01" };
+const BUY = { kit: "https://payhip.com/b/GPXET", kitpack: "https://payhip.com/b/bKXnm" };
 document.querySelectorAll("[data-buy]").forEach(a => { const u = BUY[a.dataset.buy]; if (u) a.href = u; else a.addEventListener("click", e => { e.preventDefault(); alert("Checkout opens very soon. Thank you for your patience!"); }); });
 </script>
 <script>(function(){var b=document.querySelector('.btn[data-buy="kit"]'),t=document.getElementById("stk");if(!b||!t)return;function f(){t.classList.toggle("on",b.getBoundingClientRect().bottom<0)}addEventListener("scroll",f,{passive:true});f()})();</script>
