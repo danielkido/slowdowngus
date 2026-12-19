@@ -303,7 +303,7 @@ footer a{color:var(--soft)}
 <div class="sticky"><a class="btn" href="#kit" data-buy="kit">Get the Kit — $27</a></div>
 <script>
 /* Enlaces de pago de Stripe (Payment Links). Se rellenan cuando exista la cuenta «Slow Down Gus». */
-const BUY = { kit: "", kitpack: "" };
+const BUY = { kit: "https://buy.stripe.com/4gMaEQ7Vl3S86pS32Vebu00", kitpack: "https://buy.stripe.com/4gMcMY4J99csbKcfPHebu01" };
 document.querySelectorAll("[data-buy]").forEach(a => { const u = BUY[a.dataset.buy]; if (u) a.href = u; else a.addEventListener("click", e => { e.preventDefault(); alert("Checkout opens very soon. Thank you for your patience!"); }); });
 </script>
 </body>
